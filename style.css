@@ -253,11 +253,11 @@ nav a:hover {
 
 .upcoming-card {
     display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
-    gap: 45px;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 50px;
     align-items: center;
 
-    padding: 50px;
+    padding: 45px;
 
     background: #111111;
     color: #ffffff;
@@ -373,16 +373,15 @@ nav a:hover {
 
 .upcoming-poster img {
     display: block;
-
     width: 100%;
-    max-width: 365px;
-    max-height: 540px;
-
+    max-width: 280px;
+    max-height: 420px;
     height: auto;
     object-fit: contain;
 
     box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
 }
+
 .about {
     background: #ffffff;
 }
@@ -701,6 +700,17 @@ nav a:hover {
 .team-member {
     max-width: 620px;
     padding-top: 10px;
+}
+
+.team-members {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.team-members .team-member + .team-member {
+    padding-top: 35px;
+    border-top: 1px solid #dddddd;
 }
 
 .team-role {
@@ -1165,8 +1175,8 @@ footer {
     }
 
     .chess-decoration {
-    width: 200px;
-    height: 200px;
+    width: 280px;
+    height: 280px;
     }
 
 
